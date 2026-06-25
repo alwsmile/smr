@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMR — 小型模組化反應爐</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">⚛ SMR 技術解析</div>
+    <ul class="nav-links">
+      <li><a href="#how">技術原理</a></li>
+      <li><a href="#compare">數據比較</a></li>
+      <li><a href="#radar">綜合評估</a></li>
+      <li><a href="#cases">全球案例</a></li>
+      <li><a href="#outlook">未來展望</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">新世代核能技術</div>
+    <div class="hero-title">小型模組化反應爐</div>
+    <div class="hero-subtitle">Small Modular Reactor（SMR）</div>
+    <div class="hero-desc">SMR 是輸出功率低於 300 MWe 的新型核反應爐，以模組化設計、工廠預製為核心，結合先進的被動安全系統，被視為低碳電力轉型的關鍵技術之一。</div>
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-num">&lt;300 MWe</div><div class="kpi-lbl">單爐輸出上限</div></div>
+      <div class="kpi"><div class="kpi-num">92%+</div><div class="kpi-lbl">容量因子（穩定度）</div></div>
+      <div class="kpi"><div class="kpi-num">~4g</div><div class="kpi-lbl">CO₂e / kWh 全週期排放</div></div>
+      <div class="kpi"><div class="kpi-num">60年</div><div class="kpi-lbl">設計運轉壽命</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="container">
+    <div class="section-label">技術原理</div>
+    <div class="section-title">SMR 如何運作？</div>
+    <div class="section-sub">SMR 與傳統核電站共享相同的核分裂原理，但在設計哲學上截然不同——更小、更安全、更靈活。</div>
+    <div class="how-grid">
+      <div class="how-steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <h3>核分裂產生熱能</h3>
+            <p>鈾燃料在爐心進行受控核分裂反應，釋放大量熱能，過程由控制棒精確調節。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <h3>冷卻迴路傳遞熱量</h3>
+            <p>主冷卻水迴路在高壓下循環，將爐心熱量傳遞至蒸汽產生器，一二迴路完全隔離。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <h3>蒸汽驅動渦輪發電</h3>
+            <p>二迴路水汽化後推動蒸汽渦輪機，帶動發電機輸出電力，熱效率約 33–38%。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <h3>被動安全自動停堆</h3>
+            <p>重力、自然對流等物理機制在斷電情況下仍能自主導走餘熱，不需人工介入或交流電。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <div class="step-body">
+            <h3>工廠模組化預製</h3>
+            <p>主要設備在工廠預製成模組，運至現場組裝，縮短建設週期並降低成本不確定性。</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <table class="diff-table" style="width:100%">
+          <thead>
+            <tr><th>比較面向</th><th>傳統核電</th><th>SMR</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>裝置容量</td><td class="tag-trad">1,000–1,600 MWe</td><td><span class="tag-smr">50–300 MWe</span></td></tr>
+            <tr><td>建設方式</td><td class="tag-trad">現場施工</td><td><span class="tag-smr">工廠預製模組</span></td></tr>
+            <tr><td>建設週期</td><td class="tag-trad">10–20 年</td><td><span class="tag-smr">3–5 年</span></td></tr>
+            <tr><td>安全冷卻</td><td class="tag-trad">主動系統（需電）</td><td><span class="tag-smr">被動系統（免電）</span></td></tr>
+            <tr><td>部署彈性</td><td class="tag-trad">大型電網專屬</td><td><span class="tag-smr">偏遠地區可行</span></td></tr>
+            <tr><td>初期資本</td><td class="tag-trad">極高（百億美元）</td><td><span class="tag-smr">中等（可分期）</span></td></tr>
+            <tr><td>土地需求</td><td class="tag-trad">大</td><td><span class="tag-smr">約 1/10</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON CHARTS -->
+<section id="compare">
+  <div class="container">
+    <div class="section-label">數據比較</div>
+    <div class="section-title">各發電方式全面比較</div>
+    <div class="section-sub">以同等基準比較核能（含 SMR）、再生能源與化石燃料在關鍵指標上的表現。</div>
+    <div class="chart-tabs" style="margin-top:32px">
+      <button class="tab-btn active" onclick="showChart('carbon')">碳排放量</button>
+      <button class="tab-btn" onclick="showChart('death')">安全死亡率</button>
+      <button class="tab-btn" onclick="showChart('capacity')">容量因子</button>
+      <button class="tab-btn" onclick="showChart('land')">土地佔用</button>
+      <button class="tab-btn" onclick="showChart('cost')">均化發電成本</button>
+    </div>
+    <div class="chart-wrap"><canvas id="mainChart" role="img" aria-label="發電方式比較圖表"></canvas></div>
+    <div class="legend" id="chartLegend"></div>
+    <div class="chart-note" id="chartNote"></div>
+  </div>
+</section>
+
+<!-- RADAR -->
+<section id="radar">
+  <div class="container">
+    <div class="section-label">綜合評估</div>
+    <div class="section-title">SMR 的競爭力圖像</div>
+    <div class="section-sub">從六個維度評估 SMR 相對於各類發電方式的表現，分數 1–10，越高越優。</div>
+    <div class="radar-layout">
+      <div>
+        <div class="chart-wrap" style="height:320px"><canvas id="radarChart" role="img" aria-label="SMR多維度雷達圖"></canvas></div>
+      </div>
+      <div class="radar-desc">
+        <h3>SMR 的核心優勢</h3>
+        <p>在穩定輸出、低碳排放與安全性三個面向，SMR 的表現幾乎無可匹敵。與傳統核電相比，其部署彈性與建設速度更是顯著優勢。</p>
+        <div class="score-row">
+          <div class="score-item">
+            <div class="score-label">穩定輸出</div>
+            <div class="score-bar-wrap"><div class="score-bar" style="width:95%"></div></div>
+            <div class="score-val">9.5</div>
+          </div>
+          <div class="score-item">
+            <div class="score-label">低碳排放</div>
+            <div class="score-bar-wrap"><div class="score-bar" style="width:96%"></div></div>
+            <div class="score-val">9.6</div>
+          </div>
+          <div class="score-item">
+            <div class="score-label">安全性</div>
+            <div class="score-bar-wrap"><div class="score-bar" style="width:90%"></div></div>
+            <div class="score-val">9.0</div>
+          </div>
+          <div class="score-item">
+            <div class="score-label">建設速度</div>
+            <div class="score-bar-wrap"><div class="score-bar" style="width:75%"></div></div>
+            <div class="score-val">7.5</div>
+          </div>
+          <div class="score-item">
+            <div class="score-label">土地效率</div>
+            <div class="score-bar-wrap"><div class="score-bar" style="width:88%"></div></div>
+            <div class="score-val">8.8</div>
+          </div>
+          <div class="score-item">
+            <div class="score-label">部署彈性</div>
+            <div class="score-bar-wrap"><div class="score-bar" style="width:85%"></div></div>
+            <div class="score-val">8.5</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section id="cases">
+  <div class="container">
+    <div class="section-label">實際案例</div>
+    <div class="section-title">全球 SMR 部署進程</div>
+    <div class="section-sub">從設計認證到商業運轉，多個 SMR 項目正在全球各地快速推進。</div>
+    <div class="cases-grid">
+      <div class="case-card">
+        <div class="case-header">
+          <div class="case-flag">🇨🇳</div>
+          <div class="case-title">HTR-PM 高溫氣冷堆</div>
+          <div class="case-org">中國核工業集團（CNNC）</div>
+        </div>
+        <div class="case-body">
+          <div class="case-stat">210 MWe</div>
+          <div class="case-stat-lbl">裝置容量（兩個模組）</div>
+          <p style="margin-top:12px">世界首座連接電網的商業高溫氣冷堆 SMR，2023 年於山東石島灣正式投入商業運轉。採用氦氣冷卻與球床燃料設計，固有安全特性極佳，即便在失去冷卻劑情況下也不會爐芯熔毀。</p>
+          <div class="case-tags">
+            <span class="ctag">商業運轉中</span>
+            <span class="ctag">高溫氣冷堆</span>
+            <span class="ctag">球床燃料</span>
+          </div>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-header">
+          <div class="case-flag">🇺🇸</div>
+          <div class="case-title">NuScale VOYGR</div>
+          <div class="case-org">NuScale Power</div>
+        </div>
+        <div class="case-body">
+          <div class="case-stat">77 MWe</div>
+          <div class="case-stat-lbl">單一模組輸出</div>
+          <p style="margin-top:12px">全球首個獲美國核管會（NRC）設計認證的 SMR 設計。採完全浸沒式壓水爐，整合爐心、蒸汽產生器與穩壓器為一體，可配置最多 12 個模組彈性擴充。</p>
+          <div class="case-tags">
+            <span class="ctag">NRC 認證通過</span>
+            <span class="ctag">輕水爐</span>
+            <span class="ctag">模組可擴充</span>
+          </div>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-header">
+          <div class="case-flag">🇨🇦</div>
+          <div class="case-title">BWRX-300</div>
+          <div class="case-org">GE Hitachi Nuclear Energy</div>
+        </div>
+        <div class="case-body">
+          <div class="case-stat">300 MWe</div>
+          <div class="case-stat-lbl">裝置容量</div>
+          <p style="margin-top:12px">加拿大核能安全委員會（CNSC）審查中，預計 2028–2030 年於安大略省建造。採第十代沸水爐設計，零件數量較傳統核電減少約 60%，建設成本大幅降低。</p>
+          <div class="case-tags">
+            <span class="ctag">審查中</span>
+            <span class="ctag">沸水爐</span>
+            <span class="ctag">2028 年動工</span>
+          </div>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-header">
+          <div class="case-flag">🇷🇺</div>
+          <div class="case-title">RITM-200 浮動核電站</div>
+          <div class="case-org">俄羅斯 Rosatom</div>
+        </div>
+        <div class="case-body">
+          <div class="case-stat">70 MWe</div>
+          <div class="case-stat-lbl">單爐輸出（×2 模組）</div>
+          <p style="margin-top:12px">「羅蒙諾索夫院士號」浮動核電站已在楚科奇地區穩定供電，為北極偏遠社區及石油平台提供可靠電力與熱能，驗證了 SMR 極地應用的可行性。</p>
+          <div class="case-tags">
+            <span class="ctag">運轉中</span>
+            <span class="ctag">浮動式</span>
+            <span class="ctag">北極部署</span>
+          </div>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-header">
+          <div class="case-flag">🇬🇧</div>
+          <div class="case-title">Rolls-Royce SMR</div>
+          <div class="case-org">Rolls-Royce SMR Ltd.</div>
+        </div>
+        <div class="case-body">
+          <div class="case-stat">470 MWe</div>
+          <div class="case-stat-lbl">裝置容量</div>
+          <p style="margin-top:12px">英國政府支持的旗艦 SMR 計畫，獲英國核能監管局（ONR）泛類型評估。計畫於 2030 年代在英國建造 10 座，並積極拓展出口市場，目標成本低於 £2,500/kW。</p>
+          <div class="case-tags">
+            <span class="ctag">監管審查中</span>
+            <span class="ctag">政府支持</span>
+            <span class="ctag">2030年代建造</span>
+          </div>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-header">
+          <div class="case-flag">🇰🇷</div>
+          <div class="case-title">SMART 反應爐</div>
+          <div class="case-org">韓國原子能研究院（KAERI）</div>
+        </div>
+        <div class="case-body">
+          <div class="case-stat">100 MWe</div>
+          <div class="case-stat-lbl">電力輸出（+90 MWth 熱）</div>
+          <p style="margin-top:12px">2012 年獲韓國核能安全委員會標準設計認證，為亞洲首個通過認證的 SMR。已與沙烏地阿拉伯簽署合作協議，針對海水淡化與電力供應的雙用途應用進行工程設計。</p>
+          <div class="case-tags">
+            <span class="ctag">標準設計認證</span>
+            <span class="ctag">海水淡化</span>
+            <span class="ctag">雙用途</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUTLOOK -->
+<section id="outlook">
+  <div class="container">
+    <div class="section-label" style="color:rgba(255,255,255,.6)">未來展望</div>
+    <div class="section-title" style="color:#fff">SMR 的發展軌跡</div>
+    <div class="section-sub" style="color:rgba(255,255,255,.65)">國際能源總署（IEA）與核能機構（NEA）預測，SMR 將在 2030 年代後成為能源轉型的重要支柱。</div>
+    <div class="outlook-grid">
+      <div>
+        <div class="outlook-item">
+          <h3>2025–2030：商業示範階段</h3>
+          <p>多個 SMR 設計完成監管審查並開始建造，主要市場集中在北美、英國、東歐及中國。技術標準化推進，建設成本開始下降。</p>
+        </div>
+        <div class="outlook-item">
+          <h3>2030–2040：規模量產階段</h3>
+          <p>工廠化生產線成熟，模組交期縮短至 18 個月以內。新興市場（東南亞、中東、非洲）開始部署，全球裝機量預計達 100+ GWe。</p>
+        </div>
+        <div class="outlook-item">
+          <h3>2040 年後：氫能與工業熱應用</h3>
+          <p>高溫 SMR（HTGR）為工業製氫、鋼鐵去碳、化工提供高溫過程熱，深度參與難以去碳化的工業部門，進一步擴大核能的應用版圖。</p>
+        </div>
+        <div class="outlook-item">
+          <h3>台灣的潛在角色</h3>
+          <p>受限土地面積、缺乏天然氣儲備及再生能源間歇性挑戰，台灣能源安全面臨結構性困境。SMR 低土地需求、穩定基載特性，為台灣能源轉型提供值得評估的新選項。</p>
+        </div>
+      </div>
+      <div>
+        <div class="outlook-chart-wrap"><canvas id="outlookChart" role="img" aria-label="SMR全球裝機量預測"></canvas></div>
+        <div style="font-size:12px;color:rgba(255,255,255,.45);margin-top:12px">資料來源：IEA Nuclear Power Net-Zero Scenario，NEA SMR Market Outlook 2035（預測值，各情境中位數）</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>本網頁資料整理自 IAEA、IEA、NEA、NRC 及各廠商公開文件，僅供學術參考。資料截至 2024 年底。</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
